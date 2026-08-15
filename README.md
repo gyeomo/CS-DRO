@@ -13,7 +13,7 @@
   <br>
   <sup>†</sup>Equal contribution &nbsp;&nbsp; <sup>*</sup>Corresponding author
   <br><br>
-  <a href="CS-DRO.pdf"><strong>Main Paper</strong></a> ·
+  <a href="https://dl.acm.org/doi/abs/10.1145/3770855.3818154"><strong>Main Paper</strong></a> ·
   <a href="Supplementary_Material.pdf"><strong>Supplementary Material</strong></a> ·
   <strong>Poster (TBD)</strong>
 </p>
@@ -170,12 +170,11 @@ If you find this work useful, please cite:
 
 ```bibtex
 @inproceedings{kim2026causal,
-  title     = {Causal Structure-guided Distributionally Robust Optimization
-               under Domain Shifts},
-  author    = {Kim, Seonggyeom and Choi, Eunjung and Chae, Dong-Kyu},
-  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on
-               Knowledge Discovery and Data Mining},
-  year      = {2026}
+  title={Causal Structure-guided Distributionally Robust Optimization under Domain Shifts},
+  author={Kim, Seonggyeom and Choi, Eunjung and Chae, Dong-Kyu},
+  booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
+  pages={2319--2329},
+  year={2026}
 }
 ```
 
